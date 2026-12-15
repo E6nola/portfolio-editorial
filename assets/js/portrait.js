@@ -41,7 +41,7 @@
   }
 
   const hero = document.getElementById("hero");
-  const art = frame.parentElement;
+  const art = frame.closest(".hero-art");
   let angle = 0;
   let tracking = false;
 
@@ -54,8 +54,7 @@
   }
 
   function follow(event) {
-    if (event.pointerType === "touch" || !frame.classList.contains("is-visible") ||
-        document.documentElement.dataset.motion === "reduced") {
+    if (event.pointerType === "touch" || !frame.classList.contains("is-visible")) {
       release();
       return;
     }

@@ -6,4 +6,4 @@ Situs statis dua bahasa dengan tipografi Fraunces dan Outfit, ornamen Canvas dan
 
 GitHub Pages menyajikan direktori utama branch `main`. Jalankan `python -m http.server 8000` dari direktori induk ketiga repo untuk menguji tautan silang secara lokal.
 
-Pilihan animasi disimpan di `editorial.motion`. Saat pengunjung belum menentukan pilihan, situs mengikuti preferensi gerakan perangkat. Tombol pada header dapat mengubah pilihan itu.
+Animasi aktif otomatis. Galeri Visual mendukung geser horizontal, klik kartu, dan tombol panah.

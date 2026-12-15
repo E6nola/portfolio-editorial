@@ -2,7 +2,6 @@
   "use strict";
 
   const desktop = window.matchMedia("(min-width: 1024px)");
-  const reduced = () => document.documentElement.dataset.motion === "reduced";
   const scenes = Array.from(document.querySelectorAll("#stage .scene"));
   const weave = document.querySelector(".engraving-weave");
   const rail = document.getElementById("stage-dots");
@@ -18,7 +17,7 @@
     scheduled = false;
     const y = window.scrollY;
     const height = window.innerHeight;
-    if (weave && !reduced() && y <= height) {
+    if (weave && y <= height) {
       weave.style.rotate = (-50 * y / height) + "deg";
     }
     const limit = document.documentElement.scrollHeight - height;
@@ -67,7 +66,7 @@
   }
 
   function layout() {
-    document.body.classList.toggle("is-stage", desktop.matches && !reduced());
+    document.body.classList.toggle("is-stage", desktop.matches);
     document.dispatchEvent(new CustomEvent("stage:modechange"));
     refresh();
   }
@@ -76,7 +75,7 @@
     weave?.style.removeProperty("rotate");
     feed?.destroy();
     feed = null;
-    if (!reduced() && window.Lenis) {
+    if (window.Lenis) {
       // Accumulate wheel distance, then ease out. Touch keeps native fling kinetics.
       feed = new window.Lenis({
         autoRaf: true,
@@ -90,12 +89,6 @@
     layout();
   }
 
-  function setReducedMotion(flag) {
-    if (flag) document.documentElement.dataset.motion = "reduced";
-    else delete document.documentElement.dataset.motion;
-    try { localStorage.setItem("editorial.motion", flag ? "reduced" : "full"); } catch {}
-    configureMotion();
-  }
 
   function init() {
     for (const scene of scenes) {
@@ -119,7 +112,7 @@
       for (const { target, isIntersecting } of entries) {
         if (!isIntersecting) continue;
         reveal.unobserve(target);
-        if (!reduced() && window.gsap) {
+        if (window.gsap) {
           window.gsap.fromTo(target, { y: 18, opacity: .35 },
             { y: 0, opacity: 1, duration: .43, ease: "power2.out", clearProps: "transform,opacity" });
         }
@@ -129,5 +122,5 @@
     configureMotion();
   }
 
-  window.Stage = { init, goTo, refresh, setReducedMotion };
+  window.Stage = { init, goTo, refresh };
 })();
