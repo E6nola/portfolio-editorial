@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
+<g transform="translate(688 68) rotate(0) scale(0.6)" opacity="1">
+<circle cx="0" cy="0" r="93" fill="url(#shine)"/>
+<path d="M0 -40 Q3 -3 38 0 Q3 3 0 40 Q-3 3 -38 0 Q-3 -3 0 -40" fill="#faf0d9"/>
+</g>
+<g transform="translate(636 47) rotate(0) scale(0.225)" opacity="1">
+<circle cx="0" cy="0" r="93" fill="url(#shine)"/>
+<path d="M0 -40 Q3 -3 38 0 Q3 3 0 40 Q-3 3 -38 0 Q-3 -3 0 -40" fill="#faf0d9"/>
+</g>
+<text x="59" y="86" font-family="Georgia,serif" font-size="43" font-weight="400" text-anchor="start" fill="#faf0d9">Retail transactions</text>
+<rect x="60" y="151" width="677" height="42" rx="0" fill="#887355"/>
+<text x="60" y="140" font-family="Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#e3c18b">Raw data</text>
+<text x="718" y="140" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="end" fill="#faf0d9">541,909</text>
+<rect x="60" y="252" width="497" height="42" rx="0" fill="#e3c18b"/>
+<text x="60" y="241" font-family="Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#e3c18b">Clean data</text>
+<text x="718" y="241" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="end" fill="#faf0d9">397,884</text>
+<path d="M60 341H737" fill="none" stroke="#ac8250" stroke-width="2"/>
+<text x="58" y="421" font-family="Georgia,serif" font-size="61" font-weight="400" text-anchor="start" fill="#faf0d9">4,275</text>
+<text x="245" y="415" font-family="Arial,sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#e3c18b">RFM profiles</text>
+<circle cx="527" cy="403" r="8" fill="url(#metal)"/>
+<circle cx="497" cy="414" r="5" fill="url(#metal)"/>
+<circle cx="511" cy="386" r="5" fill="url(#metal)"/>
+<circle cx="520" cy="416" r="5" fill="url(#metal)"/>
+<circle cx="493" cy="400" r="5" fill="url(#metal)"/>
+<circle cx="524" cy="394" r="5" fill="url(#metal)"/>
+<circle cx="506" cy="419" r="5" fill="url(#metal)"/>
+<circle cx="594" cy="403" r="8" fill="url(#metal)"/>
+<circle cx="564" cy="414" r="5" fill="url(#metal)"/>
+<circle cx="578" cy="386" r="5" fill="url(#metal)"/>
+<circle cx="587" cy="416" r="5" fill="url(#metal)"/>
+<circle cx="560" cy="400" r="5" fill="url(#metal)"/>
+<circle cx="591" cy="394" r="5" fill="url(#metal)"/>
+<circle cx="573" cy="419" r="5" fill="url(#metal)"/>
+<circle cx="661" cy="403" r="8" fill="url(#metal)"/>
+<circle cx="631" cy="414" r="5" fill="url(#metal)"/>
+<circle cx="645" cy="386" r="5" fill="url(#metal)"/>
+<circle cx="654" cy="416" r="5" fill="url(#metal)"/>
+<circle cx="627" cy="400" r="5" fill="url(#metal)"/>
+<circle cx="658" cy="394" r="5" fill="url(#metal)"/>
+<circle cx="640" cy="419" r="5" fill="url(#metal)"/>
+<circle cx="728" cy="403" r="8" fill="url(#metal)"/>
+<circle cx="698" cy="414" r="5" fill="url(#metal)"/>
+<circle cx="712" cy="386" r="5" fill="url(#metal)"/>
+<circle cx="721" cy="416" r="5" fill="url(#metal)"/>
+<circle cx="694" cy="400" r="5" fill="url(#metal)"/>
+<circle cx="725" cy="394" r="5" fill="url(#metal)"/>
+<circle cx="707" cy="419" r="5" fill="url(#metal)"/>
+</svg>

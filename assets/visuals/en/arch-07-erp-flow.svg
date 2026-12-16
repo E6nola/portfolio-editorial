@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
+<g transform="" opacity="0.82">
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(0 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(6.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(13.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(20 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(26.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(33.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(40 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(46.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(53.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(60 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(66.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(73.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(80 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(86.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(93.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(100 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(106.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(113.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(120 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(126.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(133.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(140 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(146.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(153.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(160 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(166.67 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="250" rx="119" ry="77.35" transform="rotate(173.33 400 250)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+</g>
+<path d="M400 250L400 69" fill="none" stroke="#ac8250" stroke-width="2"/>
+<rect x="325" y="31" width="150" height="66" rx="0" fill="#222824" stroke="#e3c18b" stroke-width="2"/>
+<text x="400" y="74" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">SD</text>
+<rect x="314" y="100" width="172" height="32" rx="3" fill="#121615"/>
+<text x="400" y="123" font-family="Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#e3c18b">Sales</text>
+<path d="M400 250L635 246" fill="none" stroke="#ac8250" stroke-width="2"/>
+<rect x="560" y="208" width="150" height="66" rx="0" fill="#222824" stroke="#e3c18b" stroke-width="2"/>
+<text x="635" y="251" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">PP</text>
+<rect x="549" y="277" width="172" height="32" rx="3" fill="#121615"/>
+<text x="635" y="300" font-family="Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#e3c18b">Production</text>
+<path d="M400 250L400 407" fill="none" stroke="#ac8250" stroke-width="2"/>
+<rect x="325" y="369" width="150" height="66" rx="0" fill="#222824" stroke="#e3c18b" stroke-width="2"/>
+<text x="400" y="412" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">MM</text>
+<rect x="314" y="438" width="172" height="32" rx="3" fill="#121615"/>
+<text x="400" y="461" font-family="Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#e3c18b">Materials</text>
+<path d="M400 250L156 246" fill="none" stroke="#ac8250" stroke-width="2"/>
+<rect x="81" y="208" width="150" height="66" rx="0" fill="#222824" stroke="#e3c18b" stroke-width="2"/>
+<text x="156" y="251" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">FI/CO</text>
+<rect x="70" y="277" width="172" height="32" rx="3" fill="#121615"/>
+<text x="156" y="300" font-family="Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#e3c18b">Accounting</text>
+<circle cx="400" cy="250" r="92" fill="#e3c18b"/>
+<text x="400" y="264" font-family="Arial,sans-serif" font-size="44" font-weight="600" text-anchor="middle" fill="#121615">ERP</text>
+</svg>

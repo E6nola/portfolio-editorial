@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 800 600" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="600" rx="0" fill="url(#space)"/>
+<g transform="" opacity="0.5">
+<circle cx="400" cy="250" r="201" fill="none" stroke="#ac8250" stroke-width="1.2"/>
+<g transform="rotate(0 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(6 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(12 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(18 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(24 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(30 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(36 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(42 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(48 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(54 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(60 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(66 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(72 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(78 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(84 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(90 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(96 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(102 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(108 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(114 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(120 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(126 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(132 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(138 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(144 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(150 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(156 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(162 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(168 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(174 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(180 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(186 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(192 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(198 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(204 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(210 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(216 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(222 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(228 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(234 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(240 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(246 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(252 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(258 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(264 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(270 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(276 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(282 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(288 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(294 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(300 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(306 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(312 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(318 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(324 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(330 400 250)" opacity="1">
+<path d="M400 49v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>
+</g>
+<g transform="rotate(336 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(342 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(348 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="rotate(354 400 250)" opacity="1">
+<path d="M400 49v6" fill="none" stroke="#ac8250" stroke-width="1.4"/>
+</g>
+<g transform="translate(400 49) rotate(0) scale(0.375)" opacity="1">
+<circle cx="0" cy="0" r="93" fill="url(#shine)"/>
+<path d="M0 -40 Q3 -3 38 0 Q3 3 0 40 Q-3 3 -38 0 Q-3 -3 0 -40" fill="#faf0d9"/>
+</g>
+</g>
+<text x="400" y="102" font-family="Georgia,serif" font-size="55" font-weight="400" text-anchor="middle" fill="#faf0d9">PHP 8 MVC</text>
+<path d="M139 250H661M400 250V438" fill="none" stroke="#ac8250" stroke-width="2"/>
+<g transform="translate(304 250) rotate(0) scale(1)" opacity="1">
+<path d="M-12 -10L0 0L-12 10" fill="none" stroke="#e3c18b" stroke-width="4"/>
+</g>
+<g transform="translate(564 250) rotate(0) scale(1)" opacity="1">
+<path d="M-12 -10L0 0L-12 10" fill="none" stroke="#e3c18b" stroke-width="4"/>
+</g>
+<g transform="translate(400 389) rotate(90) scale(1)" opacity="1">
+<path d="M-12 -10L0 0L-12 10" fill="none" stroke="#e3c18b" stroke-width="4"/>
+</g>
+<circle cx="139" cy="250" r="98" fill="none" stroke="#ac8250" stroke-width="2"/>
+<circle cx="139" cy="250" r="86" fill="#222824"/>
+<text x="139" y="259" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#faf0d9">View</text>
+<circle cx="400" cy="250" r="98" fill="none" stroke="#ac8250" stroke-width="2"/>
+<circle cx="400" cy="250" r="86" fill="#222824"/>
+<text x="400" y="259" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#faf0d9">Controller</text>
+<circle cx="661" cy="250" r="98" fill="none" stroke="#ac8250" stroke-width="2"/>
+<circle cx="661" cy="250" r="86" fill="#222824"/>
+<text x="661" y="259" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="middle" fill="#faf0d9">Model</text>
+<rect x="233" y="408" width="334" height="91" rx="9" fill="#e3c18b"/>
+<text x="400" y="465" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#121615">PDF  /  XLSX</text>
+<text x="400" y="551" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">Ekspor laporan</text>
+</svg>

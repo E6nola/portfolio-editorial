@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
+<g transform="" opacity="0.5">
+<ellipse cx="615" cy="235" rx="232" ry="281" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="227" ry="275" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="222" ry="269" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="217" ry="263" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="212" ry="257" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="207" ry="251" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="202" ry="245" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="197" ry="239" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="192" ry="233" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="187" ry="227" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="182" ry="221" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="177" ry="215" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="172" ry="209" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="167" ry="203" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="162" ry="197" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="157" ry="191" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+<ellipse cx="615" cy="235" rx="152" ry="185" transform="rotate(36 615 235)" fill="none" stroke="#ac8250" stroke-width="1.6"/>
+</g>
+<text x="61" y="105" font-family="Georgia,serif" font-size="46" font-weight="400" text-anchor="start" fill="#faf0d9">Pencarian instan</text>
+<rect x="60" y="155" width="429" height="83" rx="41" fill="#222824" stroke="#e3c18b" stroke-width="2"/>
+<circle cx="104" cy="192" r="14" fill="none" stroke="#e3c18b" stroke-width="4"/>
+<path d="M115 203l12 12" fill="none" stroke="#e3c18b" stroke-width="5"/>
+<text x="151" y="205" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="start" fill="#e3c18b">Produk</text>
+<path d="M287 177v40" fill="none" stroke="#e3c18b" stroke-width="2"/>
+<path d="M105 251v76H498" fill="none" stroke="#ac8250" stroke-width="2"/>
+<g transform="translate(498 327) rotate(0) scale(1)" opacity="1">
+<path d="M-12 -10L0 0L-12 10" fill="none" stroke="#e3c18b" stroke-width="4"/>
+</g>
+<text x="151" y="307" font-family="Arial,sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#e3c18b">AJAX</text>
+<text x="151" y="374" font-family="Arial,sans-serif" font-size="27" font-weight="600" text-anchor="start" fill="#e3c18b">PHP 8 MVC</text>
+<g transform="translate(626 282) rotate(0) scale(0.82)" opacity="1">
+<path d="M-103 -80v160a103 34 0 0 0 206 0V-80Z" fill="#e3c18b" stroke="#121615" stroke-width="4"/>
+<path d="M-103 -30a103 34 0 0 0 206 0" fill="none" stroke="#121615" stroke-width="5"/>
+<path d="M-103 25a103 34 0 0 0 206 0" fill="none" stroke="#121615" stroke-width="5"/>
+<ellipse cx="0" cy="-80" rx="103" ry="34" transform="rotate(0 0 -80)" fill="#ac8250" stroke="#121615" stroke-width="4"/>
+</g>
+<text x="626" y="319" font-family="Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#121615">SQL</text>
+<text x="625" y="420" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">PDO</text>
+</svg>

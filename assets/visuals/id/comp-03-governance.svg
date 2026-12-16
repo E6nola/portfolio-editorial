@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 800 600" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="600" rx="0" fill="url(#space)"/>
+<g transform="" opacity="0.82">
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(0 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(5.45 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(10.91 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(16.36 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(21.82 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(27.27 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(32.73 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(38.18 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(43.64 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(49.09 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(54.55 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(60 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(65.45 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(70.91 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(76.36 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(81.82 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(87.27 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(92.73 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(98.18 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(103.64 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(109.09 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(114.55 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(120 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(125.45 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(130.91 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(136.36 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(141.82 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(147.27 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(152.73 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(158.18 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(163.64 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(169.09 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+<ellipse cx="400" cy="287" rx="132" ry="85.8" transform="rotate(174.55 400 287)" fill="none" stroke="#e3c18b" stroke-width="1.3"/>
+</g>
+<g transform="translate(400 286) rotate(0) scale(0.86)" opacity="1">
+<path d="M0 -115Q55 -80 102 -79V-5Q98 73 0 121Q-98 73 -102 -5V-79Q-55 -80 0 -115Z" fill="#e3c18b"/>
+</g>
+<circle cx="400" cy="290" r="52" fill="#e3c18b"/>
+<g transform="translate(400 290) rotate(0) scale(1.04)" opacity="1">
+<path d="M-21 1l15 15 30-33" fill="none" stroke="#121615" stroke-width="10"/>
+</g>
+<text x="177" y="151" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">ISO 27001</text>
+<text x="177" y="189" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">Keamanan</text>
+<text x="614" y="151" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">RFM</text>
+<text x="614" y="189" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">Segmentasi</text>
+<text x="177" y="457" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">ERP</text>
+<text x="177" y="495" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">Integrasi</text>
+<text x="614" y="457" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="middle" fill="#faf0d9">REA</text>
+<text x="614" y="495" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#e3c18b">Akuntansi</text>
+</svg>

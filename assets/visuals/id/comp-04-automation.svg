@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 800 600" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="600" rx="0" fill="url(#space)"/>
+<g transform="translate(111 74) rotate(0) scale(0.475)" opacity="1">
+<circle cx="0" cy="0" r="93" fill="url(#shine)"/>
+<path d="M0 -40 Q3 -3 38 0 Q3 3 0 40 Q-3 3 -38 0 Q-3 -3 0 -40" fill="#faf0d9"/>
+</g>
+<g transform="translate(689 74) rotate(0) scale(0.475)" opacity="1">
+<circle cx="0" cy="0" r="93" fill="url(#shine)"/>
+<path d="M0 -40 Q3 -3 38 0 Q3 3 0 40 Q-3 3 -38 0 Q-3 -3 0 -40" fill="#faf0d9"/>
+</g>
+<text x="400" y="87" font-family="Georgia,serif" font-size="43" font-weight="400" text-anchor="middle" fill="#faf0d9">Perangkat otomasi</text>
+<path d="M62 252H738" fill="none" stroke="#ac8250" stroke-width="2"/>
+<g transform="translate(109 189) rotate(0) scale(0.28)" opacity="1">
+<g transform="rotate(0 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(36 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(72 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(108 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(144 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(180 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(216 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(252 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(288 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(324 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="#e3c18b"/>
+<circle cx="0" cy="0" r="51" fill="#121615"/>
+</g>
+<text x="176" y="199" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="start" fill="#faf0d9">Python</text>
+<text x="732" y="198" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="end" fill="#e3c18b">Sinkronisasi jadwal</text>
+<path d="M62 387H738" fill="none" stroke="#ac8250" stroke-width="2"/>
+<g transform="translate(109 324) rotate(0) scale(0.28)" opacity="1">
+<g transform="rotate(0 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(36 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(72 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(108 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(144 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(180 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(216 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(252 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(288 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(324 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="#e3c18b"/>
+<circle cx="0" cy="0" r="51" fill="#121615"/>
+</g>
+<text x="176" y="334" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="start" fill="#faf0d9">SQLite FTS5</text>
+<text x="732" y="333" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="end" fill="#e3c18b">Pencarian catatan</text>
+<path d="M62 522H738" fill="none" stroke="#ac8250" stroke-width="2"/>
+<g transform="translate(109 459) rotate(0) scale(0.28)" opacity="1">
+<g transform="rotate(0 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(36 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(72 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(108 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(144 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(180 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(216 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(252 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(288 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<g transform="rotate(324 0 0)" opacity="1">
+<rect x="-16" y="-120" width="32" height="39" rx="4" fill="#e3c18b"/>
+</g>
+<circle cx="0" cy="0" r="99" fill="#e3c18b"/>
+<circle cx="0" cy="0" r="51" fill="#121615"/>
+</g>
+<text x="176" y="469" font-family="Georgia,serif" font-size="33" font-weight="400" text-anchor="start" fill="#faf0d9">Rust + PyQt6</text>
+<text x="732" y="468" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="end" fill="#e3c18b">Profil perangkat</text>
+</svg>
