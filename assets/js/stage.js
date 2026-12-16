@@ -1,6 +1,7 @@
 (() => {
   "use strict";
 
+  const motion = window.createChapterMotion({ duration: 510, gap: 76, lift: .85 });
   const desktop = window.matchMedia("(min-width: 1024px)");
   const scenes = Array.from(document.querySelectorAll("#stage .scene"));
   const weave = document.querySelector(".engraving-weave");
@@ -56,7 +57,7 @@
     const target = document.getElementById(id);
     if (!target) return;
     syncOverlay();
-    if (feed) feed.scrollTo(target, { duration: 1.05, easing: t => 1 - (1 - t) ** 4 });
+    if (feed) feed.scrollTo(target, { onComplete: motion.navigate(target), duration: 1.05, easing: t => 1 - (1 - t) ** 4 });
     else target.scrollIntoView({ block: "start", behavior: "auto" });
   }
 
@@ -108,18 +109,8 @@
     desktop.addEventListener("change", layout);
     new ResizeObserver(scheduleUpdate).observe(document.getElementById("stage"));
 
-    const reveal = new IntersectionObserver(entries => {
-      for (const { target, isIntersecting } of entries) {
-        if (!isIntersecting) continue;
-        reveal.unobserve(target);
-        if (window.gsap) {
-          window.gsap.fromTo(target, { y: 18, opacity: .35 },
-            { y: 0, opacity: 1, duration: .43, ease: "power2.out", clearProps: "transform,opacity" });
-        }
-      }
-    }, { rootMargin: "80px 0px" });
-    document.querySelectorAll("[data-reveal]").forEach(el => reveal.observe(el));
     configureMotion();
+    motion.startFlow();
   }
 
   window.Stage = { init, goTo, refresh };

@@ -6,6 +6,6 @@ Situs statis dua bahasa dengan tipografi Fraunces dan Outfit, ornamen Canvas dan
 
 GitHub Pages menyajikan direktori utama branch `main`. Jalankan `python -m http.server 8000` dari direktori induk ketiga repo untuk menguji tautan silang secara lokal.
 
-Animasi aktif otomatis. Galeri Visual mendukung geser horizontal, klik kartu, dan tombol panah.
+Saat pertama kali maju ke bagian baru, judul, teks, dan kartu muncul bergantian. Kembali ke bagian sebelumnya langsung menampilkan isinya. Jika perangkat meminta pengurangan gerak, elemen muncul perlahan tanpa bergeser. Galeri Visual mendukung geser horizontal, klik kartu, dan tombol panah.
 
 Ilustrasi SVG di `assets/visuals/` memakai garis emas dan motif orbit. Diagram detail bahasa Indonesia dan Inggris tersedia di subfolder id dan en.
