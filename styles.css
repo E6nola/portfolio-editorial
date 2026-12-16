@@ -831,12 +831,11 @@ html .engraving:not(.is-visible) :is(canvas, svg, use) {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
-  border-radius: var(--radius-sm);
-  mask-image: radial-gradient(ellipse 66% 72%, black 58%, transparent 100%);
+  object-fit: contain;
   transition: filter .2s ease;
 }
 .tunnel-card:hover img, .tunnel-card:focus-visible img {
-  filter: brightness(1.14);
+  filter: brightness(1.1);
 }
 .tunnel-card-meta {
   margin-top: 18px;
@@ -962,12 +961,10 @@ html .engraving:not(.is-visible) :is(canvas, svg, use) {
 .comp-media {
   width: 100%;
   aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  background: var(--slate-dark);
-  border: 1px solid rgba(216, 188, 139, 0.22);
+  flex: none;
 }
 .comp-media img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -1568,6 +1565,16 @@ html .engraving:not(.is-visible) :is(canvas, svg, use) {
 .modal-gal-trigger:focus-visible img {
   border-color: var(--ink);
   box-shadow: 0 12px 26px -10px rgba(18, 20, 19, 0.42);
+}
+/* Keep the backdrop on the viewer, independent of the SVG artwork. */
+.modal-gallery img[data-visual],
+.image-lightbox-figure img[data-visual] {
+  border: 0;
+  box-shadow: none;
+  object-fit: contain;
+}
+.detail-modal-box .modal-gallery img[data-visual] {
+  background: var(--ink);
 }
 .modal-gallery figcaption {
   margin-top: 4px;

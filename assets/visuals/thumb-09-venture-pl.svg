@@ -1,30 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
-<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
-<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
-<path d="M20 418C290 367 535 455 787 28" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
-<path d="M20 421C290 359 535 451 787 34" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 424C290 351 535 447 787 40" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 427C290 343 535 443 787 46" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 430C290 335 535 439 787 52" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 433C290 327 535 435 787 58" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
-<path d="M20 436C290 319 535 431 787 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 439C290 311 535 427 787 70" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 442C290 303 535 423 787 76" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 445C290 295 535 419 787 82" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 448C290 287 535 415 787 88" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
-<path d="M20 451C290 279 535 411 787 94" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 454C290 271 535 407 787 100" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 457C290 263 535 403 787 106" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 460C290 255 535 399 787 112" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 463C290 247 535 395 787 118" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
-<path d="M20 466C290 239 535 391 787 124" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 469C290 231 535 387 787 130" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 472C290 223 535 383 787 136" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 475C290 215 535 379 787 142" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 478C290 207 535 375 787 148" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
-<path d="M20 481C290 199 535 371 787 154" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 484C290 191 535 367 787 160" fill="none" stroke="#ac8250" stroke-width="1.5"/>
-<path d="M20 487C290 183 535 363 787 166" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<defs><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
+<path d="M42 432C290 421 545 457 753 64" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
+<path d="M42 432C290 411 545 454 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 401 545 451 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 391 545 448 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 381 545 445 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 371 545 442 753 64" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
+<path d="M42 432C290 361 545 439 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 351 545 436 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 341 545 433 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 331 545 430 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 321 545 427 753 64" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
+<path d="M42 432C290 311 545 424 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 301 545 421 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 291 545 418 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 281 545 415 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 271 545 412 753 64" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
+<path d="M42 432C290 261 545 409 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 251 545 406 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 241 545 403 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 231 545 400 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 221 545 397 753 64" fill="none" stroke="#e3c18b" stroke-width="1.5"/>
+<path d="M42 432C290 211 545 394 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 201 545 391 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
+<path d="M42 432C290 191 545 388 753 64" fill="none" stroke="#ac8250" stroke-width="1.5"/>
 <circle cx="327" cy="207" r="166" fill="none" stroke="#ac8250" stroke-width="1.2"/>
 <g transform="rotate(0 327 207)" opacity="1">
 <path d="M327 41v17" fill="none" stroke="#e3c18b" stroke-width="1.4"/>

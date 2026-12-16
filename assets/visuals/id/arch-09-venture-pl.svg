@@ -1,24 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
-<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
-<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
+<defs><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
 <g transform="" opacity="0.14">
 <g transform="" opacity="0.74">
-<path d="M-10 260 C300 240 520 553 810 140" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 266 C300 248 520 548 810 144" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 272 C300 256 520 543 810 148" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 278 C300 264 520 538 810 152" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 284 C300 272 520 533 810 156" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 290 C300 280 520 528 810 160" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 296 C300 288 520 523 810 164" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 302 C300 296 520 518 810 168" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 308 C300 304 520 513 810 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 314 C300 312 520 508 810 176" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 320 C300 320 520 503 810 180" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 326 C300 328 520 498 810 184" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 332 C300 336 520 493 810 188" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 338 C300 344 520 488 810 192" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 344 C300 352 520 483 810 196" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 350 C300 360 520 478 810 200" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 240 520 553 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 248 520 548 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 256 520 543 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 264 520 538 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 272 520 533 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 280 520 528 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 288 520 523 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 296 520 518 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 304 520 513 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 312 520 508 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 320 520 503 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 328 520 498 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 336 520 493 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 344 520 488 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 352 520 483 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M36 297 C300 360 520 478 764 172" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
 </g>
 </g>
 <text x="63" y="80" font-family="Georgia,serif" font-size="42" font-weight="400" text-anchor="start" fill="#faf0d9">Titik impas</text>

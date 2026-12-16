@@ -1,60 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" stroke-linecap="round" stroke-linejoin="round">
-<defs><radialGradient id="space" cx="54%" cy="49%" r="68%"><stop stop-color="#332f26"/><stop offset="1" stop-color="#101413"/></radialGradient><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient></defs>
-<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#space)"/>
+<defs><radialGradient id="shine"><stop stop-color="#ffe3a9" stop-opacity=".56"/><stop offset="1" stop-color="#eaba71" stop-opacity="0"/></radialGradient><linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#dfc39a"/><stop offset="1" stop-color="#886136"/></linearGradient><linearGradient id="thread" gradientUnits="userSpaceOnUse" x1="24" x2="776"><stop stop-color="#e3c18b" stop-opacity="0"/><stop offset=".18" stop-color="#e3c18b"/><stop offset=".82" stop-color="#e3c18b"/><stop offset="1" stop-color="#e3c18b" stop-opacity="0"/></linearGradient></defs>
 <g transform="" opacity="0.74">
-<path d="M-10 87 C244 -190 532 653 810 266" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 93 C244 -180 532 644 810 270" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 99 C244 -170 532 635 810 274" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 105 C244 -160 532 626 810 278" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 111 C244 -150 532 617 810 282" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 117 C244 -140 532 608 810 286" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 123 C244 -130 532 599 810 290" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 129 C244 -120 532 590 810 294" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 135 C244 -110 532 581 810 298" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 141 C244 -100 532 572 810 302" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 147 C244 -90 532 563 810 306" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 153 C244 -80 532 554 810 310" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 159 C244 -70 532 545 810 314" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 165 C244 -60 532 536 810 318" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 171 C244 -50 532 527 810 322" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 177 C244 -40 532 518 810 326" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 183 C244 -30 532 509 810 330" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 189 C244 -20 532 500 810 334" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 195 C244 -10 532 491 810 338" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 201 C244 0 532 482 810 342" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 207 C244 10 532 473 810 346" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 213 C244 20 532 464 810 350" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 219 C244 30 532 455 810 354" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 225 C244 40 532 446 810 358" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 231 C244 50 532 437 810 362" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 237 C244 60 532 428 810 366" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 243 C244 70 532 419 810 370" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 249 C244 80 532 410 810 374" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 255 C244 90 532 401 810 378" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 261 C244 100 532 392 810 382" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 267 C244 110 532 383 810 386" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M24 103 C214 -161 558 614 776 284" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 107 C214 -151 558 604 776 287" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 111 C214 -141 558 594 776 290" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 115 C214 -131 558 584 776 293" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 119 C214 -121 558 574 776 296" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 123 C214 -111 558 564 776 299" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 127 C214 -101 558 554 776 302" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 131 C214 -91 558 544 776 305" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 135 C214 -81 558 534 776 308" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 139 C214 -71 558 524 776 311" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 143 C214 -61 558 514 776 314" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 147 C214 -51 558 504 776 317" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 151 C214 -41 558 494 776 320" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 155 C214 -31 558 484 776 323" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 159 C214 -21 558 474 776 326" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 163 C214 -11 558 464 776 329" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 167 C214 -1 558 454 776 332" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 171 C214 9 558 444 776 335" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 175 C214 19 558 434 776 338" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 179 C214 29 558 424 776 341" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 183 C214 39 558 414 776 344" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 187 C214 49 558 404 776 347" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 191 C214 59 558 394 776 350" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 195 C214 69 558 384 776 353" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 199 C214 79 558 374 776 356" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 203 C214 89 558 364 776 359" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 207 C214 99 558 354 776 362" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 211 C214 109 558 344 776 365" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 215 C214 119 558 334 776 368" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 219 C214 129 558 324 776 371" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 223 C214 139 558 314 776 374" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
 </g>
 <g transform="" opacity="0.74">
-<path d="M-10 324 C255 587 506 -67 810 68" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 330 C255 580 506 -57 810 72" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 336 C255 573 506 -47 810 76" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 342 C255 566 506 -37 810 80" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 348 C255 559 506 -27 810 84" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 354 C255 552 506 -17 810 88" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 360 C255 545 506 -7 810 92" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 366 C255 538 506 3 810 96" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 372 C255 531 506 13 810 100" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 378 C255 524 506 23 810 104" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 384 C255 517 506 33 810 108" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 390 C255 510 506 43 810 112" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 396 C255 503 506 53 810 116" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 402 C255 496 506 63 810 120" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 408 C255 489 506 73 810 124" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 414 C255 482 506 83 810 128" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 420 C255 475 506 93 810 132" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 426 C255 468 506 103 810 136" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 432 C255 461 506 113 810 140" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
-<path d="M-10 438 C255 454 506 123 810 144" fill="none" stroke="#e3c18b" stroke-width="1.25"/>
+<path d="M24 321 C248 541 508 -82 776 77" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 326 C248 532 508 -70 776 81" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 331 C248 523 508 -58 776 85" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 336 C248 514 508 -46 776 89" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 341 C248 505 508 -34 776 93" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 346 C248 496 508 -22 776 97" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 351 C248 487 508 -10 776 101" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 356 C248 478 508 2 776 105" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 361 C248 469 508 14 776 109" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 366 C248 460 508 26 776 113" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 371 C248 451 508 38 776 117" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 376 C248 442 508 50 776 121" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 381 C248 433 508 62 776 125" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 386 C248 424 508 74 776 129" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 391 C248 415 508 86 776 133" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 396 C248 406 508 98 776 137" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 401 C248 397 508 110 776 141" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 406 C248 388 508 122 776 145" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 411 C248 379 508 134 776 149" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
+<path d="M24 416 C248 370 508 146 776 153" fill="none" stroke="url(#thread)" stroke-width="1.25"/>
 </g>
 <circle cx="134" cy="134" r="41" fill="#121615" stroke="#e3c18b" stroke-width="1.5"/>
 <circle cx="134" cy="134" r="32" fill="url(#metal)"/>
